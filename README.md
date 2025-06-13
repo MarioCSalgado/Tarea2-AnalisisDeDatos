@@ -1,11 +1,13 @@
 # Clasificación, reducción de dimensionalidad y clustering
 
-Tarea 2 del curso **Análisis de Datos** (Universidad de Concepción, 2025). Trabajo en pareja: Joaquín San Martín y Mario Salgado.
+Tarea 2 del curso **Análisis de Datos** (Universidad de Concepción, 2025). Trabajo en pareja: Joaquín San Martín y Mario Salgado Orellana.
 
 Dos problemas de machine learning con scikit-learn:
 
 1. **Clasificación:** predecir si un estudiante es adicto a las redes sociales, comparando **regresión logística** y **random forest**.
 2. **Reducción de dimensionalidad y clustering:** comparar **PCA**, **UMAP** y **t-SNE** sobre 1.000 canciones de Spotify y agruparlas con **K-Means**.
+
+**Tecnologías:** Python, pandas, NumPy, Matplotlib, seaborn, scikit-learn, UMAP y Jupyter.
 
 ## Problema 1: adicción a redes sociales
 
