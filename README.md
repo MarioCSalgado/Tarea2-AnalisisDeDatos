@@ -1,6 +1,6 @@
 # Clasificación, reducción de dimensionalidad y clustering
 
-Tarea 2 del curso **Análisis de Datos** (Universidad de Concepción, 2025). Trabajo en pareja: Joaquín San Martín y Mario Salgado Orellana.
+Tarea 2 del curso **Análisis de Datos** (Universidad de Concepción, 2025). Trabajo en pareja: Joaquín San Martín y Mario Salgado.
 
 Dos problemas de machine learning con scikit-learn:
 
